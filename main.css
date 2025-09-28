@@ -1,0 +1,47 @@
+ body {
+      font-family: sans-serif; 
+    }
+
+    h1 {
+      text-transform: uppercase; 
+      font-family: serif; 
+    }
+
+    .centered-paragraph {
+      text-align: center;
+      font-family: sans-serif; 
+    }
+
+    .bold-italic {
+      font-weight: bold;
+      font-style: italic;
+    }
+
+    .spacing-text {
+      letter-spacing: 2px; 
+      line-height: 1.8; 
+    }
+
+    .underline-strike {
+      text-decoration: underline line-through; 
+    }
+
+    .lowercase-only {
+      text-transform: lowercase; 
+    }
+
+    .alignments {
+      text-align: left;
+    }
+
+    .alignments.right {
+      text-align: right;
+    }
+
+    .alignments.center {
+      text-align: center;
+    }
+
+    .shadow-text {
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4); 
+    }
